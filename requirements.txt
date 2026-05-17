@@ -1,0 +1,6 @@
+pandas>=1.5
+simpy>=4.0
+ortools
+requests>=2.28
+pytest>=7.0
+PyYAML>=6.0
